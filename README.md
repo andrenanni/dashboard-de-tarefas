@@ -1,6 +1,6 @@
 # 📊 Dashboard-de-tarefas
 
-Hello, world! 👋 O projeto está hospedado e pode ser acessado <a href="https://dashboard-de-tarefas.vercel.app" target="_blank">clicando aqui</a>
+Hello, world! 👋 O projeto está hospedado e pode ser acessado <a href="https://dashboard-de-tarefas.vercel.app" target="_blank">clicando aqui.</a>
 
 Projeto desenvolvido como parte de um desafio técnico de Front-End, com o objetivo de criar um dashboard responsivo para gerenciamento e acompanhamento de tarefas, utilizando React, Context API, Tailwind CSS e Recharts.
 
@@ -38,28 +38,30 @@ O Recharts foi utilizado para construir o gráfico de distribuição das tarefas
 
 ## Como executar o projeto
 
-*Pré-requisitos*
+**Pré-requisitos**
 
 - Node.js instalado.
 - npm instalado.
 
-1. *Clone o repositório*
+1. **Clone o repositório**
 
 git clone https://github.com/andrenanni/dashboard-de-tarefas.git
 
-2. *Acesse a pasta do projeto*
+2. **Acesse a pasta do projeto**
 
 cd dashboard-de-tarefas
 
-3. *Instale as dependências*
+3. **Instale as dependências**
+
+- *Node.js (versão 22 ou superior).*
 
 npm install
 
-4. *Execute a aplicação*
+4. **Execute a aplicação**
 
 npm run dev
 
 Acesse o endereço disponibilizado no terminal.
 
-## 🎨 Rascunho feito no Figma com algumas referências<a href="https://www.figma.com/design/kF2s1p3fBJpL00kqgimbzh/Projeto-desafio-t%C3%A9cnico---Front-end?node-id=0-1&t=ZycZ1typpjwkPvBi-1" target="_blank">aqui</a>
+## 🎨 Rascunho feito no Figma com algumas referências<a href="https://www.figma.com/design/kF2s1p3fBJpL00kqgimbzh/Projeto-desafio-t%C3%A9cnico---Front-end?node-id=0-1&t=ZycZ1typpjwkPvBi-1" target="_blank"> aqui</a>
 
